@@ -21,14 +21,14 @@ The following metadata types are currently supported:
 | Data Extension Template            | -          | OOTB Database table schemas used for special cases like Transactional Journeys.                                    |
 | Data Extract Type                  | -          | Types of Data Extracts enabled for a specific business unit. This normally should not be stored.                   |
 | E-Mail (Classic)                   | -          | **DEPRECATED**: Old way of saving E-Mails; please migrate these to the new E-Mail (`Asset: message`).                  |
-| E-Mail Send Definition             | Yes        | Mainly used in Automations as "Send Email Activity".                                                               |
+| E-Mail Send Definition             | in testing | Mainly used in Automations as "Send Email Activity".                                                               |
 | Folder                             | Yes        | Used to structure all kinds of other metadata.                                                                     |
 | FTPLocation                        | -          | A File Location that can be used for the export or import of files to/from Marketing Cloud.                           |
-| Journey                            | beta only  | Journey from Builder (internally called "Interaction").                                                            |
-| Journey: Entry Event Definition    | beta only  | Used in Journeys (Interactions) to define Entry Events.                                                            |
+| Journey                            | in testing | Journey from Builder (internally called "Interaction").                                                            |
+| Journey: Entry Event Definition    | in testing | Used in Journeys (Interactions) to define Entry Events.                                                            |
 | List                               | -          | Old way of storing data. Still used for central Email Subscriber DB.                                               |
-| Mobile Connect Code                | -          | Mobile Connect Shore or Long Codes used for sending. First 50 per BU are retrieved                                 |
-| Mobile Connect Keyword             | Yes        | Mobile Connect keywords configured within the Business Unit. First 50 per BU are retrieved                         |
+| Mobile Connect Code                | -          | Mobile Connect Shore or Long Codes used for sending.                                 |
+| Mobile Connect Keyword             | in testing | Mobile Connect keywords configured within the Business Unit.                        |
 | Role                               | Yes        | User Roles define groups that grant users access to SFMC systems.                                      |
 | Transactional Email                | Yes        | Lets you send immediate Email messages via API events                                                              |
 | Transactional Push                 | Yes        | Lets you send immediate Push messages via API events                                                               |
