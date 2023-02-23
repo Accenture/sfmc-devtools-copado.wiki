@@ -1,0 +1,1 @@
+Please refer to the [GitHub Issue tracker](https://github.com/Accenture/sfmc-devtools-copado/issues) for any currently known issues or to report new ones.
