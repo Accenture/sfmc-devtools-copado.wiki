@@ -42,7 +42,7 @@ Please ensure you limit retrievable types to only supported ones to reduce loadi
 ## Required versions 
 
 ### MCDEV version
-We currently expect mcdev@4.1.12. Please ensure you use this version or higher if you plan to interact with your repo manually (outside of Copado).
+We currently expect mcdev@**4.1.12**. Please ensure you use this version or higher if you plan to interact with your repo manually (outside of Copado).
 
 ### Copado Deployer version
-The latest version of this extension was validated with and adjusted for Copado 20.1. Previous versions would cause issues, but so could newer versions. 
+The latest version of this extension was validated with and adjusted for Copado Deployer **20.1**. Previous versions would cause issues, but so could newer versions. 
