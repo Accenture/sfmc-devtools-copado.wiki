@@ -22,8 +22,8 @@ The following metadata types are currently supported:
 | Data Extract Type                  | -          | Types of Data Extracts enabled for a specific business unit. This normally should not be stored.                   |
 | E-Mail (Classic)                   | -          | **DEPRECATED**: Old way of saving E-Mails; please migrate these to the new E-Mail (`Asset: message`).                  |
 | E-Mail Send Definition             | in testing | Mainly used in Automations as "Send Email Activity".                                                               |
-| Folder                             | Yes        | Used to structure all kinds of other metadata.                                                                     |
 | FileLocation                        | -          | A File Location that can be used for the export or import of files to/from Marketing Cloud.                           |
+| Folder                             | Yes        | Used to structure all kinds of other metadata.                                                                     |
 | Journey                            | in testing | Journey from Builder (internally called "Interaction").                                                            |
 | Journey: Entry Event Definition    | in testing | Used in Journeys (Interactions) to define Entry Events.                                                            |
 | List                               | -          | Old way of storing data. Still used for central Email Subscriber DB.                                               |
